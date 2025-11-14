@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>$0 Solar Program – Eligibility Check</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f7f9fb; color: #222; }
+    .hero { padding: 60px 20px; text-align: center; background: white; }
+    h1 { font-size: 36px; margin-bottom: 10px; }
+    p { font-size: 18px; max-width: 700px; margin: 10px auto; }
+    .cta-btn { background: #0077ff; padding: 15px 30px; color: white; font-size: 20px; text-decoration: none; border-radius: 8px; display: inline-block; margin-top: 20px; }
+    .section { padding: 40px 20px; text-align: center; }
+    ul { list-style: none; padding: 0; }
+    li { font-size: 18px; margin: 10px 0; }
+    .form-container { max-width: 700px; margin: 20px auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>$0 Solar Program – Check Your Eligibility</h1>
+    <p>See instantly if your New York home qualifies for zero-out-of-pocket solar installation. Complete the 2-minute pre‑qualification form below. If you qualify, you will receive instructions to call or email us to schedule your free assessment.</p>
+    <a href="#form" class="cta-btn">Start Eligibility Check</a>
+  </div>
+
+  <div class="section">
+    <h2>Program Highlights</h2>
+    <ul>
+      <li>✔ Up to 50% Off Electric Bill</li>
+      <li>✔ 30% Property Tax Credit</li>
+      <li>✔ $5,000 NY State Rebate</li>
+      <li>✔ Zero Upfront Cost</li>
+      <li>✔ Government-Funded Incentives</li>
+    </ul>
+  </div>
+
+  <div id="form" class="form-container">
+    <h2>Pre‑Qualification Form</h2>
+    <p>This space is reserved for embedding your smart form (JotForm or Typeform). Replace below with your embed code.</p>
+    <code>
+      <!-- Example:
+      <iframe src="YOUR_JOTFORM_EMBED_URL" width="100%" height="700" style="border:none;"></iframe>
+      -->
+    </code>
+  </div>
+</body>
+
+<!-- ADDITIONAL CONTENT BELOW -->
+
+<!-- JotForm Logic Instructions -->
+<h2>JotForm Smart Form Setup</h2>
+<p><strong>Step-by-Step Setup:</strong></p>
+<ol>
+<li>Create a new form and choose a blank layout.</li>
+<li>Add the required fields: Name, Phone, Email, Address, Ownership, Electric Bill Range, Roof Condition, Sun Exposure, Shading, Preferred Contact Method, Best Time to Contact.</li>
+<li>Enable Conditional Logic under <em>Settings → Conditions</em>.</li>
+</ol>
+
+<h3>Qualification Logic Rules</h3>
+<p><strong>IF ALL ARE TRUE:</strong></p>
+<ul>
+<li>Owns property = Yes</li>
+<li>Electric bill ≥ $100</li>
+<li>Roof condition = Good or Unsure</li>
+<li>Roof gets sun = Yes or Unsure</li>
+<li>Located in New York (zip begins with 10, 11, 12, or 13)</li>
+</ul>
+<p><strong>THEN → Show Qualified Thank-You Page</strong></p>
+<p><strong>ELSE → Show Not Qualified Thank-You Page</strong></p>
+
+<h2>Qualified Thank-You Page HTML</h2>
+<pre>
+<h1>Congratulations — You May Qualify!</h1>
+<p>Based on your answers, you may be eligible for the $0 Solar Program.</p>
+<p><strong>Next Step: Contact Us to Schedule Your Free Assessment</strong></p>
+<p>📞 Call: (555) 123-4567<br>
+📧 Email: hello@yourcompany.com<br>
+📅 Book Online: <a href="https://calendly.com/yourlink">Schedule Here</a></p>
+<p>Please have a recent electric bill available for your appointment.</p>
+</pre>
+
+<h2>Not Qualified Thank-You Page HTML</h2>
+<pre>
+<h1>Thank You — Not Eligible at This Time</h1>
+<p>Your responses indicate you may not qualify for this solar program right now.</p>
+<p>This could be due to bill usage, roof condition, or property type.</p>
+<p>If you believe this is incorrect, you may request a manual review:</p>
+<p>📧 Email: hello@yourcompany.com</p>
+<p>We will notify you if eligibility criteria change.</p>
+</pre>
+
+<h2>Autoresponder Emails</h2>
+<h3>Qualified Email</h3>
+<pre>
+Subject: You May Qualify — Next Step to Schedule Your Solar Assessment
+
+Hi {{name}},
+
+Great news! Your answers indicate you may qualify for our $0 Solar Program.
+
+To schedule your free assessment, please contact us:
+📞 Call: (555) 123-4567
+📧 Email: hello@yourcompany.com
+📅 Book Online: https://calendly.com/yourlink
+
+Please have a recent electric bill handy.
+
+Thank you,
+Your Solar Team
+</pre>
+
+<h3>Not Qualified Email</h3>
+<pre>
+Subject: Thank You — Solar Program Update
+
+Hi {{name}},
+
+Thank you for completing the eligibility form. At this time, it appears the program may not be a match.
+
+If you believe this was an error or wish a manual review, reply to this email.
+
+We're here to help.
+
+Your Solar Team
+</pre>
+
+<h2>Call Handling Script</h2>
+<pre>
+"Hi, this is [Your Name], thanks for completing your solar eligibility check.
+The great news is that your home may qualify for the $0 Solar Program.
+I can schedule your free assessment now — what works better, today or tomorrow?
+Please have a recent electric bill available for the appointment."
+</pre>
+
+</html>
